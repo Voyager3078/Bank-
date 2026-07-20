@@ -1,0 +1,13 @@
+Systems: 
+  - Client:
+      Simple screen for login and inputs from user to interact with the rest of the application
+  - Gateway:
+      Connects client to the rest of the application 
+  - Account Manager:
+      Manages accounts status, transfer limits, etc. Makes requests to read the database or alter it in the case of creating new accounts
+  - Queue:
+      Controls trafic to avoid crashes and send transfers to the Event Processor
+  - Event Processor:
+      Does the math for the transactions and make requests to alter the Database
+  - Database:
+      Holds information and responds to requests
